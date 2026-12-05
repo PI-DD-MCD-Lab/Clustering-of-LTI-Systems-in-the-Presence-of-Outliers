@@ -1,0 +1,6 @@
+function C = Cdc(alpha,n) 
+id = 1:n; 
+C =  exp(-alpha(1)/2)...
+     * (diag(alpha(2).^(-id/2) ./ sqrt(1-alpha(3)^2).^ (id<n))...
+        - alpha(3)*diag(alpha(2).^(-id(2:end)/2), 1) / sqrt(1-alpha(3)^2));
+end

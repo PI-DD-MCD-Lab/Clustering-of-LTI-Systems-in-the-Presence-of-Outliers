@@ -1,0 +1,8 @@
+.DS_Store
+._*
+__MACOSX/
+*.tdms
+dataset_*/
+databank_*.mat
+Sysbank*.mat
+*.asv
